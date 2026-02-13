@@ -1,6 +1,6 @@
 use anyhow::bail;
 use deadpool_postgres::Pool;
-use rand::Rng;
+use rand::RngExt;
 use rand_distr::Distribution;
 use rand_distr::LogNormal;
 
